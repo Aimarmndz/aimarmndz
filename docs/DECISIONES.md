@@ -1,5 +1,18 @@
 # Decisiones
 
+## 2027-01-02 · El cargo pasa a DevSecOps
+
+**Contexto.** El puesto ha cambiado y aimar.dev ya dice DevSecOps.
+
+**Decisión.** Mismo cargo en el README y en los dos banners, también en sus
+textos alternativos.
+
+**Alternativas descartadas.** Cambiar solo el README: el banner es lo primero
+que se lee y seguiría con el cargo anterior.
+
+**Consecuencias.** El cargo está en tres archivos y en `lib/config.ts` de
+aimar.dev: si cambia, se cambian todos.
+
 ## 2026-10-21 · Badges estáticos sin servicios externos
 
 **Contexto.** Con el perfil ya publicado, los badges de shields.io y el

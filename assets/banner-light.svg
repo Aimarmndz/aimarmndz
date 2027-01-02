@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
-  <title id="title">Aimar Méndez — Junior DevOps &amp; SysAdmin, Canary Islands</title>
+  <title id="title">Aimar Méndez — DevSecOps, Canary Islands</title>
   <style>
     /* Fuente del sistema: GitHub sirve el SVG como imagen y no carga fuentes externas */
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #1f2328; }
@@ -25,7 +25,7 @@
 
   <text x="40" y="94" font-size="18"><tspan class="accent">$</tspan> whoami</text>
   <text x="40" y="138" class="name">Aimar Méndez</text>
-  <text x="40" y="174" font-size="18" class="muted">Junior DevOps &amp; SysAdmin · Infrastructure · Automation · Databases</text>
+  <text x="40" y="174" font-size="18" class="muted">DevSecOps · Infrastructure · Automation · Databases</text>
   <text x="40" y="222" font-size="18"><tspan class="accent">$</tspan> uptime</text>
   <text x="40" y="252" font-size="18" class="muted">building reliable systems from the Canary Islands <tspan class="accent cursor">█</tspan></text>
 </svg>

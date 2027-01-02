@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-dark.svg" width="100%" alt="Aimar Méndez — Junior DevOps & SysAdmin, Canary Islands" />
+    <img src="assets/banner-dark.svg" width="100%" alt="Aimar Méndez — DevSecOps, Canary Islands" />
   </picture>
 </a>
 
@@ -19,10 +19,10 @@
 
 ## ~/about
 
-I'm a **Junior DevOps & SysAdmin** who enjoys building reliable systems, automating repetitive work, and squeezing every drop of performance out of the stack. I split my time between **infrastructure, databases, and the ever-growing DevOps toolbelt**.
+I do **DevSecOps** and enjoy building reliable systems, automating repetitive work, and squeezing every drop of performance out of the stack. I split my time between **infrastructure, databases, and the ever-growing DevOps toolbelt**.
 
 ```yaml
-role: Junior DevOps & SysAdmin
+role: DevSecOps
 company: Arenna Labs
 location: Canary Islands, Spain
 focus: [systems, automation, databases, reliability]
